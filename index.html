@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Database</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Employee Database</h2>
+
+<input type="text" id="name" placeholder="Enter Name">
+<input type="text" id="role" placeholder="Enter Role">
+<button onclick="addEmployee()">Add Employee</button>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Role</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="employeeList"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
