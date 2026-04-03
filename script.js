@@ -31,6 +31,7 @@ function displayEmployees() {
                 <td>${emp.name}</td>
                 <td>${emp.role}</td>
                 <td>
+                    <button onclick="editEmployee(${index})">Edit</button>
                     <button onclick="deleteEmployee(${index})">Delete</button>
                 </td>
             </tr>
@@ -44,4 +45,18 @@ function deleteEmployee(index) {
     localStorage.setItem("employees", JSON.stringify(employees));
 
     displayEmployees();
+}
+
+function editEmployee(index) {
+    let newName = prompt("Enter new name", employees[index].name);
+    let newRole = prompt("Enter new role", employees[index].role);
+
+    if (newName && newRole) {
+        employees[index].name = newName;
+        employees[index].role = newRole;
+
+        localStorage.setItem("employees", JSON.stringify(employees));
+
+        displayEmployees();
+    }
 }
